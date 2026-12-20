@@ -1,0 +1,25 @@
+# Editor dan sistem operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment dan log
+.env
+*.log
+
+# Berkas sementara
+*.tmp
+*.bak
+
+# NestJS
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+/src/generated/prisma
+.vercel
+.env.local
+!.env.example

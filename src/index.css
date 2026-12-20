@@ -1,0 +1,46 @@
+:root {
+  --bs-body-font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  --bs-border-color: #ebe8e4;
+  --bs-border-radius: 10px;
+  --bs-border-radius-lg: 14px;
+}
+
+body {
+  background-color: #f5f4f2;
+}
+
+.logo::before {
+  content: "";
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  margin-right: 0.5rem;
+  border-radius: 8px;
+  background-color: #e8603c;
+  vertical-align: middle;
+}
+
+.btn-primary {
+  --bs-btn-bg: #e8603c;
+  --bs-btn-border-color: #e8603c;
+  --bs-btn-hover-bg: #d14f2c;
+  --bs-btn-hover-border-color: #d14f2c;
+  --bs-btn-active-bg: #d14f2c;
+  --bs-btn-active-border-color: #d14f2c;
+}
+
+.btn-link {
+  --bs-btn-color: #e8603c;
+  --bs-btn-hover-color: #d14f2c;
+  --bs-btn-active-color: #d14f2c;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #e8603c;
+  box-shadow: 0 0 0 0.2rem rgba(232, 96, 60, 0.2);
+}
+
+.card {
+  border-radius: 14px;
+}

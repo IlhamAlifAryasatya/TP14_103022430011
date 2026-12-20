@@ -1,0 +1,1 @@
+-- Migrasi kosong, tidak ada perubahan skema.
