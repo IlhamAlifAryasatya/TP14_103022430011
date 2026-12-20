@@ -20,8 +20,8 @@ Salin `backend/.env.example` menjadi `backend/.env`, lalu isi nilainya.
 
 ## Production
 
-- Frontend: https://tp14-stokin.vercel.app
-- Backend: https://tp14-stokin-backend.vercel.app
+- Frontend: https://tp14-taskin.vercel.app
+- Backend: https://tp14-taskin-backend.vercel.app
 - Basis data: PostgreSQL (Neon)
 
 Konfigurasi production diisi lewat Environment Variables di Vercel:
