@@ -31,7 +31,7 @@ async function bootstrap() {
     new ValidationPipe({ whitelist: true, forbidNonWhitelisted: true }),
   );
 
-  // Render menyuntikkan nomor port lewat environment variable
+  // Vercel menyuntikkan nomor port lewat environment variable
   const port = process.env.PORT ?? 3001;
   await app.listen(port);
 }
